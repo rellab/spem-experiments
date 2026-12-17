@@ -1,4 +1,4 @@
-# Section 6.2/6.3: runtime, iteration counts and accuracy of the three M-steps
+# Section 6.2/6.4: runtime, iteration counts and accuracy of the three M-steps
 # on synthetic data (d = 2, 3), alpha = 1e-3, common protocol.
 include(joinpath(@__DIR__, "..", "src", "lib.jl"))
 const ALPHA = 1e-3

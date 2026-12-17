@@ -1,4 +1,4 @@
-# Section 6.4 (second part): Corollary 1 at stopped iterates, outer tolerance varied.
+# Section 6.5 (second part): Corollary 1 at stopped iterates, outer tolerance varied.
 include(joinpath(@__DIR__, "..", "src", "lib.jl"))
 const ALPHA = 1e-3
 kinds = [(:indep, 0.0, "indep"), (:gauss, 0.5, "gauss0.5"), (:clayton, 2.0, "clayton2")]

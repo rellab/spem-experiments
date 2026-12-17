@@ -1,4 +1,4 @@
-# Section 6.2 (remark on direct solution): the MAP problem is concave, so it can also be solved
+# Section 6.3 (comparison with a direct Newton method): the MAP problem is concave, so it can also be solved
 # without EM by a damped Newton method on the tangent space.  This script times that solver
 # (cold start from the uniform weights, stop at ||P grad L_K|| <= 1e-6) against SP-EM and
 # Newton-EM under the common stopping rule, on the data of exp_large.jl (K = 500).

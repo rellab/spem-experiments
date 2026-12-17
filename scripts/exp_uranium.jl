@@ -1,4 +1,4 @@
-# Section 6.6: Cook-Johnson uranium exploration data (7 elements, K = 655).
+# Section 6.7: Cook-Johnson uranium exploration data (7 elements, K = 655).
 # Protocol follows Nakayama (2026): mid-rank pseudo-observations, shared random
 # start per (pair, m), alpha = 1e-3, common stopping rule, repeats with AB/BA order.
 include(joinpath(@__DIR__, "..", "src", "lib.jl"))

@@ -1,4 +1,4 @@
-# Section 6.5: sensitivity to the initial value (d = 2).
+# Section 6.6: sensitivity to the initial value (d = 2).
 include(joinpath(@__DIR__, "..", "src", "lib.jl"))
 const ALPHA = 1e-3
 kinds = [(:indep, 0.0, "indep"), (:gauss, 0.5, "gauss0.5"), (:gauss, 0.9, "gauss0.9"),
