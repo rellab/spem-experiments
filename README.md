@@ -64,7 +64,7 @@ A consistency check of the three M-step solvers against each other and against t
 julia --project=. -e 'include("src/lib.jl"); self_check()'
 ```
 
-Running all six scripts takes a few hours on a laptop; `exp_runtime.jl` and `exp_uranium.jl` are the longest.
+Running all eight Julia scripts takes a few hours on a laptop; `exp_runtime.jl` and `exp_uranium.jl` are the longest.
 
 ## Mapping to the paper
 
